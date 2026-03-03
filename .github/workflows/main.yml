@@ -1,0 +1,11 @@
+name: Test Bot
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run simple command
+        run: echo "Bot is working!"
